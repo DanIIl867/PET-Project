@@ -1,47 +1,41 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Регистрация - CodeHub</title>
+    <title>Реєстрація — CodeSpace UA</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Регистрация в CodeHub</h1>
+        <h1>Реєстрація</h1>
     </header>
-    
+
     <nav>
-        <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="about.html">О нас</a></li>
-            <li><a href="register.html">Регистрация</a></li>
-            <li><a href="events.html">Мероприятия</a></li>
-            <li><a href="contact.html">Контакты</a></li>
-        </ul>
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про нас</a>
+        <a href="events.html">Заходи</a>
+        <a href="register.html">Реєстрація</a>
+        <a href="contact.html">Контакти</a>
     </nav>
-    
-    <section>
-        <h2>Создайте аккаунт</h2>
-        <form action="#" method="post"> <!-- Прототип, без реальной отправки -->
-            <label for="name">Имя:</label>
-            <input type="text" id="name" name="name" required>
-            
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-            
-            <label for="password">Пароль:</label>
-            <input type="password" id="password" name="password" required>
-            
-            <label for="confirm">Подтвердите пароль:</label>
-            <input type="password" id="confirm" name="confirm" required>
-            
-            <button type="submit">Зарегистрироваться</button>
-        </form>
-    </section>
-    
-    <footer>
-        <p>&copy; 2025 CodeHub. Все права защищены.</p>
-    </footer>
+
+    <main>
+        <div class="form-center">
+            <h2>Створити акаунт</h2>
+            <form>
+                <input type="text" placeholder="Ім'я та прізвище" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <input type="password" placeholder="Повторіть пароль" required>
+                <button type="submit">Зареєструватися</button>
+            </form>
+
+            <p style="text-align:center; margin-top:25px;">
+                Вже є акаунт? <a href="login.html"><strong>Увійти</strong></a>
+            </p>
+        </div>
+    </main>
+
+    <footer>© 2025 CodeSpace UA</footer>
 </body>
 </html>
